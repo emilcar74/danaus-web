@@ -14,8 +14,8 @@
   <link rel="canonical" href="https://danaus.app/">
   <link rel="icon" href="assets/favicon-64.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="styles.css?v=2">
-  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="styles.css?v=3">
+  <script src="script.js?v=3" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main"><span data-copy="skip">Saltar al contenido</span></a>
@@ -146,11 +146,13 @@
         <p data-copy="autoFillLead">Danaus intenta rellenar el título, el precio, las notas y la foto según lo que pueda leer de la página. También puedes pegar un enlace en Ideas y tocar Completar desde el enlace. Tus datos existentes se conservan.</p>
       </div>
       <figure class="single-screen demo-media">
-        <div class="phone ">
-      <img class="phone-screen" src="assets/screens/ideas-es.webp" data-src-en="assets/screens/ideas-en.webp" alt="Ideas en Danaus, donde se guardan los enlaces" data-alt-en="Ideas in Danaus, where shared links are saved" width="690" height="1500" decoding="async" loading="lazy">
-      <img class="phone-frame" src="assets/iphone-frame.webp" alt="" width="880" height="1668" decoding="async" loading="lazy">
-    </div>
-        <figcaption><span data-copy="demoCaption">Después de guardar, verás el regalo en Ideas.</span></figcaption>
+        <video class="demo-video" width="720" height="1560" controls playsinline preload="none" poster="assets/demo/amazon-autocompletado.webp" aria-labelledby="amazon-video-caption">
+          <source src="assets/demo/amazon-autocompletado.mp4" type="video/mp4">
+          <track kind="captions" src="assets/demo/amazon-es.vtt" srclang="es" label="Español" default>
+          <track kind="captions" src="assets/demo/amazon-en.vtt" srclang="en" label="English">
+          <a href="assets/demo/amazon-autocompletado.mp4" data-copy="demoDownload">Descargar el vídeo</a>
+        </video>
+        <figcaption id="amazon-video-caption" data-copy="demoCaption">Autocompletado en Danaus Plus en 20 segundos.</figcaption>
       </figure>
     </section>
 

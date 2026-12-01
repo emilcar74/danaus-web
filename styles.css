@@ -414,6 +414,19 @@ figcaption {
 
 .single-screen .phone { width: min(100%, 250px); }
 .single-screen figcaption { margin-top: -.5rem; }
+.demo-media { padding-top: 1.15rem; }
+.demo-media figcaption { margin-top: .7rem; }
+.demo-video {
+  display: block;
+  width: min(100%, 17rem);
+  height: auto;
+  aspect-ratio: 720 / 1560;
+  border-radius: .85rem;
+  background: #171412;
+  box-shadow: 0 7px 22px rgb(22 35 30 / .16);
+}
+.demo-video:focus-visible { outline: 3px solid var(--teal); outline-offset: 4px; }
+.demo-video::cue { background-color: #211d19; color: #fffaf3; }
 .plus-media { order: -1; background: var(--sand); }
 .plus .feature-copy h2 { max-width: 13ch; }
 .task-list { margin: 1.1rem 0 0; padding-left: 1.45rem; }

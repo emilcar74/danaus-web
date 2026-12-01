@@ -32,7 +32,8 @@ const english = {
   "amazonStepThree": "Open Ideas. You’ll find the gift in your personal library.",
   "autoFillTitle": "Auto-fill with Danaus Plus",
   "autoFillLead": "Danaus tries to fill in the title, price, notes and photo from the page. You can also paste a link into an idea and tap Complete from link. Danaus keeps what you’ve already entered.",
-  "demoCaption": "After saving, you’ll see the gift in Ideas.",
+  "demoCaption": "See Danaus Plus fill in a gift idea in 20 seconds.",
+  "demoDownload": "Download the video",
   "plusEyebrow": "Danaus Plus",
   "plusTitle": "A gift library for two",
   "plusLead": "Invite one person through iCloud and choose which profiles to manage together. You can both edit dates, ideas and gifts. Use People to switch between personal contacts, shared contacts or both.",
@@ -134,6 +135,7 @@ const root = document.documentElement;
 const languageButton = document.querySelector(".language-button");
 const themeButton = document.querySelector(".theme-button");
 const themeMeta = document.querySelector('meta[name="theme-color"]');
+const demoVideo = document.querySelector(".demo-video");
 
 function storedPreference(key) {
   try {
@@ -189,6 +191,11 @@ function applyLanguage(language) {
     const { src, alt } = useEnglish ? image.english : image.spanish;
     if (image.element.getAttribute("src") !== src) image.element.src = src;
     image.element.alt = alt;
+  }
+  if (demoVideo) {
+    for (const track of demoVideo.textTracks) {
+      track.mode = track.language === root.lang ? "showing" : "disabled";
+    }
   }
 
   languageButton.querySelector("span").textContent = useEnglish ? "ES" : "EN";
