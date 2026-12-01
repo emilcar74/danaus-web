@@ -1,0 +1,10 @@
+{
+  "name": "danaus-web",
+  "private": true,
+  "scripts": {
+    "build:manual": "node scripts/build-manual.mjs"
+  },
+  "devDependencies": {
+    "markdown-it": "15.0.3"
+  }
+}

@@ -9,6 +9,10 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://danaus.app/manual.html</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://danaus.app/privacy.html</loc>
     <priority>0.6</priority>
   </url>

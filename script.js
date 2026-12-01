@@ -1,236 +1,259 @@
-const translations = {
-  en: {
-    skip: "Skip to content",
-    navHow: "How it works",
-    navPeople: "People",
-    navPrivacy: "Privacy",
-    navUpdates: "Updates",
-    navQuestions: "Questions",
-    navStatus: "Download",
-    backHome: "Home",
-    heroEyebrow: "iPhone app · Your memory for giving",
-    heroTitle: "Gifts begin long before you buy them.",
-    heroLead: "Danaus brings important dates, ideas, shopping and the little details about each person together, so giving can feel simple again.",
-    heroPrimary: "See how it works",
-    heroSecondary: "Learn about privacy",
-    heroMeta: "iPhone · Private iCloud · No ads · No tracking",
-    birthday: "Birthday",
-    anniversary: "Anniversary",
-    valentine: "Valentine's Day",
-    christmas: "Christmas",
-    kings: "Three Kings Day",
-    howEyebrow: "How it works",
-    howTitle: "From the next date to the right gift.",
-    howLead: "Danaus keeps the pace of a personal organiser: first the person, then the occasion and, whenever it appears, the idea.",
-    stepOneTitle: "Remember the occasion",
-    stepOneText: "Import people from Contacts or add them manually. Birthdays, anniversaries and special dates stay ordered by proximity.",
-    stepTwoTitle: "Save the idea",
-    stepTwoText: "Save an idea as soon as it comes to mind, adding a price, link, photo or notes. You can assign a person and occasion whenever you like.",
-    stepThreeTitle: "Shop calmly",
-    stepThreeText: "Move the idea to Shopping, mark it when ready and keep a private history of what you gave each year.",
-    productEyebrow: "Designed for iPhone Duo",
-    productTitle: "Making the most of the new iPhone Duo.",
-    productLead: "Danaus introduces a two-pane navigation design so you can view upcoming occasions and each person’s details at the same time.",
-    productPointOne: "Keep the occasion list and each profile visible side by side.",
-    productPointTwo: "Ideas and Shopping gain quick actions to move gifts, mark them bought or open links.",
-    productPointThree: "Select several gifts to manage them together.",
-    productPointFour: "Navigation and accessibility improve throughout the app.",
-    filter: "Filter",
-    occasions: "Occasions",
-    thisWeek: "This week",
-    nextWeek: "Next week",
-    sampleBirthday: "Birthday",
-    sampleAnniversary: "Anniversary",
-    sampleKings: "Three Kings Day",
-    sampleDateOne: "Aug 3",
-    sampleDateTwo: "Aug 8",
-    sampleDateThree: "Jan 6",
-    tabOccasions: "Occasions",
-    tabIdeas: "Ideas",
-    tabShopping: "Shopping",
-    tabPeople: "People",
-    tabSettings: "Settings",
-    peopleEyebrow: "One profile per person",
-    peopleTitle: "Not only what to give. Also who it is for.",
-    peopleLead: "Ideas, likes, sizes and past gifts live together in one clear profile. The context that usually gets lost stays where you need it.",
-    featureIdeasTitle: "Ideas by occasion",
-    featureIdeasText: "A Three Kings idea stays a Three Kings idea. Danaus groups every gift under the right occurrence.",
-    featureLikesTitle: "Likes and dislikes",
-    featureLikesText: "Small personal details, stored without turning a profile into a social network or a public page.",
-    featureSizesTitle: "Sizes",
-    featureSizesText: "Garment and size, without unnecessary forms. Just the information you need while shopping.",
-    featureHistoryTitle: "Gift history",
-    featureHistoryText: "Tell the 2026 birthday from the 2027 one and avoid repeating the gift you had forgotten about.",
-    privacyEyebrow: "Truly private",
-    privacyTitle: "Your gifts are none of our business.",
-    privacyLead: "Danaus has no proprietary accounts, ads, analytics or tracking. Your data is stored on-device and synced through your private iCloud database.",
-    privacyFactOneTitle: "Only your iCloud.",
-    privacyFactOneText: "The developer does not receive or have access to its contents.",
-    privacyFactTwoTitle: "Contacts on demand.",
-    privacyFactTwoText: "Danaus only imports the people you choose.",
-    privacyFactThreeTitle: "Local export.",
-    privacyFactThreeText: "You can save a JSON copy of your data.",
-    privacyFactFourTitle: "Clean links.",
-    privacyFactFourText: "Danaus does not track or modify them, or add affiliate codes.",
-    privacyLink: "Read the privacy policy →",
-    faqEyebrow: "Questions",
-    faqTitle: "Good to know.",
-    faqOneQuestion: "Do I need to create an account?",
-    faqOneAnswer: "No. Danaus uses the iCloud account already configured on your device and does not create an additional account.",
-    faqTwoQuestion: "What happens when I change iPhone?",
-    faqTwoAnswer: "Install Danaus using the same iCloud account and your people, occasions, ideas and gifts return when syncing finishes.",
-    faqThreeQuestion: "Does Danaus modify my contacts?",
-    faqThreeAnswer: "No. If you import someone, Danaus copies the selected data to its private storage. It never writes changes back to Contacts.",
-    faqFourQuestion: "Can I create my own occasions?",
-    faqFourAnswer: "Yes. Alongside birthdays, anniversaries, Valentine's Day, Christmas and Three Kings Day, you can add custom types and change their name and colour.",
-    faqFiveQuestion: "Are there ads or analytics?",
-    faqFiveAnswer: "No. Danaus contains no advertising, analytics SDK or third-party tracking.",
-    faqSixQuestion: "What if I imported too many people?",
-    faqSixAnswer: "You can search for them and select several to delete together. You can also delete everyone and start again from Settings. Neither action changes the Contacts app.",
-    faqSevenQuestion: "Does Danaus track shopping links?",
-    faqSevenAnswer: "No. It opens the original address without changing it, adding affiliate codes or telling the developer about your visit or purchase.",
-    updatesEyebrow: "Updates",
-    updatesTitle: "An app that improves without losing its calm.",
-    updatesLead: "Here you will find the important changes in each Danaus release.",
-    currentReleaseVersion: "Danaus 1.2.1",
-    currentReleaseTitle: "A fuller picture of each gift",
-    currentReleaseStatus: "Available",
-    release121One: "Add a gift photo from your library or take one with the camera.",
-    release121Two: "Rate the recipient’s reaction with up to five stars, including half stars. Slide your finger to adjust the rating.",
-    release121Three: "JSON backups now include ideas without a recipient, along with their photos and ratings.",
-    release12Version: "Danaus 1.2",
-    release12Title: "Ready for iPhone Duo",
-    release12One: "Danaus is now ready for the new iPhone Duo, with a two-pane navigation design that makes better use of its display.",
-    release12Two: "View upcoming occasions and each person’s details side by side.",
-    release12Three: "Manage Ideas and Shopping faster with new swipe actions: move gifts, mark them as bought, open links, or select several items at once.",
-    release12Four: "Navigation and accessibility improvements throughout the app.",
-    release11Version: "Danaus 1.1",
-    release11Title: "Ideas worth sharing",
-    release11One: "Share gift ideas through AirDrop or Mail with the gift details only.",
-    release11Two: "Open received ideas in Danaus and add them to your list to organise later.",
-    release11Three: "A new Ideas-to-Shopping flow: moved ideas leave Ideas, and pending gifts can be moved back if you change your mind.",
-    release11Four: "Sort People by first or last name, open their full profile and edit their Likes and Dislikes.",
-    release11Five: "Crop people’s photos before using them.",
-    release11Six: "Accessibility, stability and iOS 27 compatibility improvements.",
-    release102One: "You can now delete a specific occasion from a person's profile.",
-    release102Two: "Danaus prevents accidentally adding a duplicate occasion to the same person.",
-    release102Three: "Stability and accessibility improvements.",
-    previousReleaseVersion: "Danaus 1.0.2",
-    releaseTitle: "Occasion improvements",
-    previousReleaseStatus: "Previous",
-    release101Title: "Gift creation made simpler",
-    release101One: "Choose a person easily from the recipient list.",
-    release101Two: "Assign gifts to a past or future celebration.",
-    release101Three: "Stability and accessibility improvements.",
-    closingEyebrow: "Danaus for iPhone",
-    closingTitle: "Remembering is the first gift.",
-    closingLead: "Danaus is now available on the App Store.",
-    closingAction: "Contact support",
-    footerTagline: "Occasions, ideas and gifts. A personal app for iPhone.",
-    footerBy: "Created by",
-    footerProduct: "Product",
-    footerHelp: "Help",
-    support: "Support",
-    privacy: "Privacy",
-    footerClosing: "Made with care for people who enjoy giving.",
-    supportEyebrow: "Support",
-    supportTitle: "Help with Danaus.",
-    supportLead: "If you found a problem, have a suggestion or need help with the app, write to me. Danaus is made and supported by a real person.",
-    supportContactTitle: "Get in touch",
-    supportContactText: "You can send feedback and screenshots directly from the app or by email.",
-    supportButton: "Email support",
-    supportUsefulTitle: "What information is useful",
-    supportUsefulOne: "What you were doing and what you expected to happen.",
-    supportUsefulTwo: "What actually happened.",
-    supportUsefulThree: "iPhone model, iOS version and Danaus version.",
-    supportPrivateNote: "Avoid including names, photos, notes or private gift details unless they are essential to explain the problem.",
-    supportSyncTitle: "If something does not appear on another device",
-    supportSyncOne: "Check that both devices use the same iCloud account.",
-    supportSyncTwo: "Check that both devices have the same version of Danaus installed.",
-    supportSyncThree: "Open Settings in Danaus and confirm that iCloud is available.",
-    supportSyncFour: "After making a small change, compare the last export on the source device with the last import on the destination device.",
-    supportSyncFive: "If an iCloud error appears, include its text, operation and date in your report.",
-    supportSyncNote: "Danaus shows completed events reported by CloudKit. That date helps with troubleshooting, but does not by itself guarantee that every device has received every change. The developer cannot inspect the contents of your private database.",
-    privacyPolicyEyebrow: "Privacy",
-    privacyPolicyTitle: "Privacy policy.",
-    privacyPolicyLead: "Danaus is a personal app for organising people, occasions and gifts. This policy explains what information it uses and where it is stored.",
-    privacyEffective: "Effective from August 1, 2026.",
-    policyDataTitle: "Data you add",
-    policyDataText: "Danaus stores the people, occasions, gift ideas, shopping, history, likes, dislikes, sizes, photos, links, prices, notes and satisfaction ratings you choose to enter. This information is used exclusively to provide the app's features.",
-    policyCloudTitle: "Storage and iCloud",
-    policyCloudText: "Data is stored on your device. When iCloud is available, it is synced through the private CloudKit database in your Apple account to keep Danaus up to date across your devices. The developer does not receive or have access to the contents of that private database.",
-    policyContactsTitle: "Contacts and photos",
-    policyContactsText: "Danaus asks for Contacts access only when you decide to import people. You can select individual people using the system picker or allow a broader import. Camera and photo library access are only requested when you decide to add or change a photo.",
-    policyNotificationsTitle: "Notifications",
-    policyNotificationsText: "Reminders are scheduled locally on your device. Danaus does not send names, occasions or notification contents to the developer. CloudKit may use silent Apple push notifications to tell the app about changes in your private database.",
-    policyLinksTitle: "Gift links",
-    policyLinksText: "When you open a link saved with a gift, Danaus uses the original address. It does not track your browsing, change the link, add identifiers or affiliate codes, or receive information about your visit or purchase.",
-    policyTrackingTitle: "Tracking, advertising and analytics",
-    policyTrackingText: "Danaus contains no advertising, analytics SDK or third-party tracking. It does not sell or share personal data with advertisers or data brokers.",
-    policyControlTitle: "Control and deletion",
-    policyControlText: "You can edit or delete content in Danaus and export a local JSON copy from Settings. Data synced through iCloud can also be managed from your Apple account settings.",
-    policyChangesTitle: "Changes to this policy",
-    policyChangesText: "If a future version materially changes how data is handled, this policy and the App Store privacy information will be updated before that version is released.",
-    policyContactTitle: "Contact",
-    policyContactText: "For any privacy-related question, you can write from the",
-    supportLower: "support page"
-  }
+const english = {
+  "heroEyebrow": "Your gift planner",
+  "heroLineOne": "Stay ready for",
+  "heroLineTwo": "the next gift",
+  "heroLead": "Keep important dates, gift ideas and purchases together. See what you’ve already given each person.",
+  "storeDownload": "Download on the App Store",
+  "heroGuide": "See how it works",
+  "howTitle": "From the date to the gift",
+  "howLead": "Remember the occasion, save an idea and keep track of what you buy.",
+  "stepOccasionsTitle": "An occasion",
+  "stepOccasionsText": "Add someone from Contacts or enter their details yourself. Save their dates, check them in the calendar and turn on reminders in Settings.",
+  "stepIdeasTitle": "An idea",
+  "stepIdeasText": "Tap + in Ideas and enter a gift name. Add a link, price, photo or notes and choose a recipient later.",
+  "stepShoppingTitle": "A purchase",
+  "stepShoppingText": "Choose a recipient and swipe right to move the idea to Shopping. Mark it as Bought to keep it in the person’s history.",
+  "amazonJumpTitle": "Save an idea from Amazon",
+  "amazonJumpText": "Send the product link to Danaus from your iPhone’s share sheet.",
+  "plusJumpTitle": "Shared Contacts with Danaus Plus",
+  "plusJumpText": "Plan dates and gifts with one other person in an iCloud library.",
+  "peopleTitle": "A profile for each person",
+  "peopleLead": "Check their likes, dislikes and sizes. In Bought, see what you gave them for each celebration and record how they liked it.",
+  "calendarTitle": "Calendar and reminders",
+  "calendarLead": "Open the calendar from Occasions to see the month. Create your own occasion types in Settings and choose when to receive reminders.",
+  "shareIdeaTitle": "Send someone an idea",
+  "shareIdeaLead": "Tap Share gift idea in the gift editor and send it via AirDrop or Mail. The file includes the name, price, link and notes. The recipient can save it to Ideas.",
+  "profileCaption": "Person’s profile",
+  "calendarCaption": "Occasions calendar",
+  "amazonTitle": "Save an idea from Amazon",
+  "amazonLead": "Save links from Amazon, other shops or any app that shares the product page.",
+  "amazonStepOne": "Open the product, tap Share and choose Danaus. Look under More if you don’t see it.",
+  "amazonStepTwo": "Check the title and tap Save. The draft already has the link.",
+  "amazonStepThree": "Open Ideas. You’ll find the gift in your personal library.",
+  "autoFillTitle": "Auto-fill with Danaus Plus",
+  "autoFillLead": "Danaus tries to fill in the title, price, notes and photo from the page. You can also paste a link into an idea and tap Complete from link. Danaus keeps what you’ve already entered.",
+  "demoCaption": "After saving, you’ll see the gift in Ideas.",
+  "plusEyebrow": "Danaus Plus",
+  "plusTitle": "A gift library for two",
+  "plusLead": "Invite one person through iCloud and choose which profiles to manage together. You can both edit dates, ideas and gifts. Use People to switch between personal contacts, shared contacts or both.",
+  "plusSetup": "Open Settings → iCloud → Shared Contacts to set up the library, prepare an invitation and move profiles. Each participant needs access to Danaus Plus.",
+  "plusPurchase": "Danaus Plus includes link auto-fill and is a one-time purchase that supports Apple Family Sharing. Find the price or restore a purchase in Settings → Danaus Plus.",
+  "plusCaption": "Shared Contacts in Settings · Spanish interface.",
+  "duoTitle": "Two panes on iPhone Duo",
+  "duoLead": "In landscape, Danaus places the list and details side by side when there’s enough room. Check upcoming occasions while viewing a profile or edit a gift while keeping the list in sight.",
+  "privacyTitle": "Your data in iCloud",
+  "privacyLead": "Danaus stores data on your iPhone and syncs your personal library when iCloud is available. The person you invite can access the library you share. You can save a JSON backup of your personal library in Settings.",
+  "privacyShort": "Danaus runs without a separate account, ads, analytics or tracking.",
+  "privacyLink": "Read the privacy policy",
+  "faqTitle": "Frequently asked questions",
+  "faqRecipientQuestion": "Can I save a gift without a recipient?",
+  "faqRecipientAnswer": "Yes. Enter a name in Ideas and save it. Add a recipient and occasion when you’re ready. Choose a recipient before moving it to Shopping.",
+  "faqDatesQuestion": "Can I add my own occasions?",
+  "faqDatesAnswer": "Open Settings → Occasion Types → Add occasion type, choose a name and colour, then add the new type to someone’s profile.",
+  "faqContactsQuestion": "What happens to my Apple Contacts?",
+  "faqContactsAnswer": "If you import contacts, Danaus copies the details you allow it to access. Changes you make in Danaus leave your Apple contacts intact.",
+  "faqPlusQuestion": "Do I need Danaus Plus to save a link?",
+  "faqPlusAnswer": "You can save a link and enter details yourself with the core app. Danaus Plus adds auto-fill and an iCloud library you can share.",
+  "faqIncompleteQuestion": "What if the price or photo is missing?",
+  "faqIncompleteAnswer": "Review the draft and add what’s missing. The fields Danaus can fill depend on the page. If a price is listed in a different currency, Danaus may put it in Notes.",
+  "faqRestoreQuestion": "How do I get my data back when I change iPhone?",
+  "faqRestoreAnswer": "Use the same Apple Account and allow iCloud time to download your data. If you saved a JSON backup, you can restore it from Settings → Data.",
+  "updatesTitle": "What’s new",
+  "release13": "Save product pages to Ideas from the iOS share sheet. Danaus Plus introduces link auto-fill and a shared library for two.",
+  "release121": "Add a photo and a rating to gifts. JSON backups include ideas without a recipient, their photos and ratings.",
+  "olderReleases": "Earlier versions",
+  "release12": "A layout adapted for iPhone Duo and quick actions in Ideas and Shopping.",
+  "release111": "Improved Occasions filtering and age calculation for recent birthdays. Move gifts back from Shopping to Ideas directly.",
+  "release11": "Share ideas through AirDrop or Mail and save ideas you receive. Sort People by first name or surname and crop profile photos.",
+  "release102": "Remove an occasion from a person’s profile. Danaus prevents adding the same occasion twice.",
+  "release101": "Pick a recipient from the list and assign a gift to a past or future celebration.",
+  "closingTitle": "Danaus for iPhone",
+  "closingHelp": "Contact support",
+  "supportTitle": "Help with Danaus",
+  "supportLead": "Learn how to use Danaus, what to check when iCloud changes are missing and how to contact me.",
+  "supportButton": "Email support",
+  "readManual": "Read the complete manual (Spanish)",
+  "supportContactTitle": "What to include in your message",
+  "supportContactText": "Tell me what you were doing, what you expected and what happened. Include your iPhone model, iOS version and Danaus version. Find the app version in Settings → About.",
+  "supportPrivate": "If you send a screenshot, crop out private names, photos, notes and gifts that don’t relate to your question.",
+  "supportPersonalTitle": "If a personal change hasn’t arrived",
+  "supportSyncOne": "Check that both devices use the same Apple Account and have the same version of Danaus installed.",
+  "supportSyncTwo": "In Settings, check that iCloud is available. After making a small change, compare the latest export on the first device with the latest import on the second.",
+  "supportSyncThree": "If you see an error, tap Share iCloud diagnostic and include the text in your message. It contains technical information about syncing.",
+  "supportSharedTitle": "If a shared profile is missing",
+  "supportShared": "Check which Apple Account received the invitation and make sure you both have access to Danaus Plus. In People, choose All contacts or Shared contacts. Check download, sync or move status in Settings → iCloud → Shared Contacts.",
+  "supportLinkTitle": "If link auto-fill is missing some details",
+  "supportLink": "Check that Danaus Plus is active in Settings. If you already have it, try Restore purchases. Every website provides different details. You can fill in any empty field and still save the idea.",
+  "faqNav": "FAQ",
+  "policyTitle": "Privacy policy",
+  "policyLead": "How Danaus uses the data you save and what happens when you sync, share contacts or fill in details from a link.",
+  "policyEffective": "Effective since 1 August 2026. This revision covers Danaus 1.3.",
+  "policyDataTitle": "Data you save",
+  "policyData": "Danaus uses the data you add to provide its features. This includes profiles, occasions, ideas, purchases, history, likes, dislikes, sizes, photos, links, prices, notes and ratings.",
+  "policyCloudTitle": "Storage and iCloud",
+  "policyCloud": "Data is stored on your device. When iCloud is available, your personal library syncs through the private CloudKit database in your Apple Account. The developer has no access to private or shared content.",
+  "policyShared": "With Shared Contacts, the invited account can view and edit shared data. iCloud manages the invitation. Downloaded shared data is available offline. When a later sync confirms that access has been removed, Danaus removes the guest’s local copy.",
+  "policyPlusTitle": "Danaus Plus",
+  "policyPlus": "Apple handles the purchase and access through Family Sharing. Danaus checks access through StoreKit.",
+  "policyContactsTitle": "Contacts and photos",
+  "policyContacts": "Danaus requests access to Contacts when you choose to import people. You can select individual contacts or authorise a broader import. Danaus copies the information you authorise. The app requests camera or photo library access when you choose to add or change a photo.",
+  "policyNotificationsTitle": "Notifications",
+  "policyNotifications": "Your device schedules reminders and keeps their contents on the device. CloudKit can use silent Apple notifications to tell Danaus when an iCloud library changes.",
+  "policyLinksTitle": "Gift links",
+  "policyLinks": "When you use auto-fill with Danaus Plus, the app requests the linked page from the website and may download an image. If Apple Intelligence is available, Apple’s model can process details from that page on your device to suggest information for your gift.",
+  "policyOpenLinks": "When you open a saved link, Danaus uses the original address without tracking, modifications or added affiliate codes. The developer receives no information about your visits or purchases. The app explains how it handles links the first time you open one.",
+  "policyTrackingTitle": "Advertising and analytics",
+  "policyTracking": "Danaus runs without a separate account, advertising, analytics SDKs or third-party tracking. Personal data stays out of ad networks and data brokers’ hands.",
+  "policyControlTitle": "Managing your data",
+  "policyControl": "You can edit or delete data in Danaus, export a JSON backup of your personal library and restore it in Settings. Your device processes the file. Your Apple Account also provides controls for data stored in iCloud.",
+  "policyChangesTitle": "Changes and contact",
+  "policyChanges": "If a release changes how data is handled, we’ll update this policy and the App Store privacy information before distributing it.",
+  "privacyContact": "Contact us about privacy",
+  "homeMetaDescription": "Remember dates, save gift ideas, share contacts and keep track of purchases with Danaus for iPhone.",
+  "homeMetaTitle": "Danaus · Your gift planner for iPhone",
+  "skip": "Skip to content",
+  "navHow": "How it works",
+  "navHelp": "Help",
+  "navManual": "Manual (Spanish)",
+  "navStore": "App Store",
+  "footerBy": "Made by",
+  "navUpdates": "What’s new",
+  "navSupport": "Support",
+  "navPrivacy": "Privacy",
+  "supportMetaDescription": "Find help with Danaus, Danaus Plus, Shared Contacts and iCloud sync.",
+  "supportMetaTitle": "Help and support · Danaus",
+  "privacyMetaDescription": "How Danaus uses, syncs and protects your data.",
+  "privacyMetaTitle": "Privacy policy · Danaus",
+  "manualMetaTitle": "User manual (Spanish) · Danaus",
+  "manualMetaDescription": "Read the complete Danaus 1.3 manual in Spanish.",
+  "manualContents": "Table of contents",
+  "manualBackToContents": "Back to contents"
 };
 
 const root = document.documentElement;
-const themeMeta = document.querySelector('meta[name="theme-color"]');
 const languageButton = document.querySelector(".language-button");
 const themeButton = document.querySelector(".theme-button");
-const spanishCopies = new Map(
-  [...document.querySelectorAll("[data-copy]")].map((element) => [element.dataset.copy, element.textContent])
-);
+const themeMeta = document.querySelector('meta[name="theme-color"]');
+
+function storedPreference(key) {
+  try {
+    return localStorage.getItem(key);
+  } catch {
+    return null;
+  }
+}
+
+function storePreference(key, value) {
+  try {
+    localStorage.setItem(key, value);
+  } catch {
+    // The controls still work in the current page if storage is unavailable.
+  }
+}
+
+const translatedText = [...document.querySelectorAll("[data-copy]")].map((element) => ({
+  element,
+  spanish: element.textContent,
+  english: english[element.dataset.copy]
+}));
+const translatedMeta = [...document.querySelectorAll("[data-meta]")].map((element) => ({
+  element,
+  spanish: element.content,
+  english: english[element.dataset.meta]
+}));
+const translatedLabels = [...document.querySelectorAll("[data-label-en]")].map((element) => ({
+  element,
+  spanish: element.getAttribute("aria-label"),
+  english: element.dataset.labelEn
+}));
+const translatedImages = [...document.querySelectorAll("[data-src-en]")].map((element) => ({
+  element,
+  spanish: { src: element.getAttribute("src"), alt: element.alt },
+  english: { src: element.dataset.srcEn, alt: element.dataset.altEn }
+}));
 
 function applyLanguage(language) {
-  const nextLanguage = language === "en" ? "en" : "es";
-  root.lang = nextLanguage;
-  document.querySelectorAll("[data-copy]").forEach((element) => {
-    const key = element.dataset.copy;
-    const translated = nextLanguage === "es"
-      ? spanishCopies.get(key)
-      : translations[nextLanguage]?.[key];
-    if (translated) element.textContent = translated;
-  });
-  document.querySelectorAll("[data-src-es][data-src-en]").forEach((image) => {
-    image.src = image.dataset[`src${nextLanguage === "es" ? "Es" : "En"}`];
-    image.alt = image.dataset[`alt${nextLanguage === "es" ? "Es" : "En"}`];
-  });
-  if (languageButton) {
-    languageButton.querySelector("span").textContent = nextLanguage === "es" ? "EN" : "ES";
-    languageButton.setAttribute("aria-label", nextLanguage === "es" ? "Cambiar idioma" : "Change language");
+  const useEnglish = language === "en";
+  root.lang = useEnglish ? "en" : "es";
+
+  for (const text of translatedText) {
+    text.element.textContent = useEnglish ? text.english : text.spanish;
   }
-  if (themeButton) {
-    themeButton.setAttribute("aria-label", nextLanguage === "es" ? "Cambiar tema" : "Change theme");
+  for (const meta of translatedMeta) {
+    meta.element.content = useEnglish ? meta.english : meta.spanish;
   }
-  localStorage.setItem("danaus-language", nextLanguage);
+  for (const label of translatedLabels) {
+    label.element.setAttribute("aria-label", useEnglish ? label.english : label.spanish);
+  }
+  for (const image of translatedImages) {
+    const { src, alt } = useEnglish ? image.english : image.spanish;
+    if (image.element.getAttribute("src") !== src) image.element.src = src;
+    image.element.alt = alt;
+  }
+
+  languageButton.querySelector("span").textContent = useEnglish ? "ES" : "EN";
+  languageButton.setAttribute("aria-label", useEnglish ? "Switch to Spanish" : "Cambiar a inglés");
+  updateThemeControl();
+}
+
+function updateThemeControl() {
+  const dark = root.dataset.theme === "dark";
+  const useEnglish = root.lang === "en";
+  const label = dark
+    ? (useEnglish ? "Use light theme" : "Activar tema claro")
+    : (useEnglish ? "Use dark theme" : "Activar tema oscuro");
+  themeButton.setAttribute("aria-label", label);
+  const icon = dark ? "assets/icons/sun.svg" : "assets/icons/moon.svg";
+  const image = themeButton.querySelector("img");
+  if (image.getAttribute("src") !== icon) image.src = icon;
 }
 
 function applyTheme(theme) {
-  const nextTheme = theme === "dark" ? "dark" : "light";
-  root.dataset.theme = nextTheme;
-  if (themeMeta) themeMeta.content = nextTheme === "dark" ? "#0e0d0c" : "#f4f1ed";
-  if (themeButton) {
-    themeButton.setAttribute("aria-label", root.lang === "es" ? "Cambiar tema" : "Change theme");
-  }
-  localStorage.setItem("danaus-theme", nextTheme);
+  const dark = theme === "dark";
+  root.dataset.theme = dark ? "dark" : "light";
+  themeMeta.content = dark ? "#181a17" : "#faf6ef";
+  updateThemeControl();
 }
 
-const initialLanguage = localStorage.getItem("danaus-language")
-  || (navigator.language.toLowerCase().startsWith("es") ? "es" : "en");
-const initialTheme = localStorage.getItem("danaus-theme")
-  || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+const prefersDark = window.matchMedia("(prefers-color-scheme: dark)");
+const preferredLanguage = storedPreference("danaus-language")
+  ?? (navigator.language.toLowerCase().startsWith("es") ? "es" : "en");
 
-applyLanguage(initialLanguage);
-applyTheme(initialTheme);
+applyLanguage(preferredLanguage);
+applyTheme(storedPreference("danaus-theme") ?? (prefersDark.matches ? "dark" : "light"));
+languageButton.hidden = false;
+themeButton.hidden = false;
 
-languageButton?.addEventListener("click", () => {
-  applyLanguage(root.lang === "es" ? "en" : "es");
+languageButton.addEventListener("click", () => {
+  const nextLanguage = root.lang === "es" ? "en" : "es";
+  applyLanguage(nextLanguage);
+  storePreference("danaus-language", nextLanguage);
 });
 
-themeButton?.addEventListener("click", () => {
-  applyTheme(root.dataset.theme === "dark" ? "light" : "dark");
+themeButton.addEventListener("click", () => {
+  const nextTheme = root.dataset.theme === "dark" ? "light" : "dark";
+  applyTheme(nextTheme);
+  storePreference("danaus-theme", nextTheme);
 });
+
+prefersDark.addEventListener("change", ({ matches }) => {
+  if (!storedPreference("danaus-theme")) applyTheme(matches ? "dark" : "light");
+});
+
+const manualIndex = document.querySelector(".manual-index");
+if (manualIndex && window.matchMedia("(max-width: 760px)").matches) {
+  manualIndex.open = false;
+}
+
+// Reveal an older release when an existing link points directly to its heading.
+function showLinkedDetails() {
+  if (!location.hash) return;
+  const target = document.getElementById(location.hash.slice(1));
+  const details = target?.closest("details");
+  if (details && !details.open) {
+    details.open = true;
+    target.scrollIntoView();
+  }
+}
+window.addEventListener("hashchange", showLinkedDetails);
+showLinkedDetails();
