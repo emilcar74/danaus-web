@@ -26,6 +26,6 @@ npm run build:manual
 
 ## Demostración desde Amazon
 
-La sección `#enlaces` de la portada incluye los pasos y una captura de Ideas.
-Cuando esté grabado el vídeo, usa esa misma ubicación e incluye controles
-nativos, subtítulos en español e inglés, y una imagen inicial.
+La sección `#enlaces` de la portada incluye los pasos y un vídeo de
+autocompletado con Danaus Plus. El vídeo usa controles nativos, subtítulos en
+español e inglés y una imagen de portada. Los archivos están en `assets/demo/`.
