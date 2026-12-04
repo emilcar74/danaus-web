@@ -188,8 +188,7 @@ html[data-theme="dark"] .text-link .icon { filter: invert(1); }
 }
 
 .button:hover { background: var(--button-hover); }
-.button .icon { flex: none; filter: brightness(0) invert(1); }
-html[data-theme="dark"] .button .icon { filter: none; }
+.button .icon { flex: none; }
 .nav-cta { white-space: nowrap; }
 .nav-cta .icon { width: 20px; height: 20px; }
 
